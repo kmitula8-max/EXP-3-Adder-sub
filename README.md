@@ -89,7 +89,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 ```
 <img width="1920" height="1080" alt="output 3" src="https://github.com/user-attachments/assets/07ce63bb-c9ba-4c51-9844-7dc2d8181efc" />
 
-```
+
 
 
 
